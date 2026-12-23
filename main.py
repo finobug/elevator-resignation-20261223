@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I stopped between 11 and 12: he rehearsed resigning to my mirror, "
+    "I stopped between 6 and 7: he rehearsed resigning to my mirror, "
     "pointing on 'effective immediately,' and I wanted take three to "
     "land before his boss did."
 )
